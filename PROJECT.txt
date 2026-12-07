@@ -1,0 +1,4 @@
+SOLIS STUDIO — AI Automation Studio
+Interactive AI Automation & human-centered digital experience for small and medium businesses.
+
+Features interactive 3D WebGL scenes, spatial audio, and human-first communication workflows with full SOLIS STUDIO branding, zero third-party trackers, and local-only browser state.

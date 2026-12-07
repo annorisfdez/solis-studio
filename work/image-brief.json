@@ -1,0 +1,14 @@
+{
+  "project": "SOLIS STUDIO — AI Automation Studio",
+  "workflow": "built-in image-generator",
+  "style": "Modern 3D glassmorphic and matte-ceramic studio render; soft lavender, periwinkle, deep indigo, warm coral, and butter-gold highlights; centered 70% safe mask area; no text or watermarks",
+  "assets": {
+    "agency-logo.png": "Minimalist interlocking hexagonal neural-prism geometric emblem in deep obsidian indigo with periwinkle-violet accent on clean white",
+    "header-image.png": "Frosted-glass AI core sphere surrounded by orbiting pastel nodes for customer chat, smart scheduling, and business growth",
+    "the_joke.png": "24/7 AI customer support assistant orb bridging two sculptural pastel dialogue bubbles with warm golden resonance rings",
+    "the_client.png": "Frosted-glass prism funnel above a minimalist circular table transforming periwinkle sparks into golden qualified-lead spheres",
+    "the_outing.png": "Floating frosted-glass appointment calendar grid with coral/gold time-slot tiles, pastel business cubes, and concentric clock ring",
+    "low-end-video-01.png": "Iridescent glass prism refracting light into three synchronized pastel AI workflow ribbons through circular automation gates",
+    "low-end-video-02.png": "Ascending matte-ceramic and frosted-glass architectural arches with luminous golden and coral spheres for SMB growth"
+  }
+}

@@ -1,0 +1,675 @@
+/* ==========================================================================
+   SOLIS STUDIO — Awwwards-Grade Visual Direction & Motion Polish
+   Bold, unmistakable creative-director upgrade layered non-destructively
+   over app.css. Preserves all WebGL canvases, Vue transitions, and GSAP logic.
+   ========================================================================== */
+
+:root {
+  --solis-ink: #12152b;
+  --solis-ink-soft: rgba(18, 21, 43, 0.8);
+  --solis-muted: #5a6078;
+  --solis-accent-gradient: linear-gradient(
+    125deg,
+    #5b3fd6 0%,
+    #c84b9e 55%,
+    #f07167 100%
+  );
+  --solis-glass-bg: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.76) 0%,
+    rgba(255, 255, 255, 0.54) 100%
+  );
+  --solis-glass-border: rgba(255, 255, 255, 0.86);
+  --solis-glass-shadow: 0 28px 72px rgba(24, 20, 58, 0.14),
+    0 4px 16px rgba(91, 63, 214, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* 1. Cinematic Studio Atmosphere, Color Grade & Ambient Aurora Vignette
+   -------------------------------------------------------------------------- */
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: radial-gradient(
+    circle at 18% 15%,
+    #eadcf8 0%,
+    #cabfe9 42%,
+    #a8b2e8 100%
+  );
+}
+
+::selection {
+  background: rgba(91, 63, 214, 0.24);
+  color: var(--solis-ink);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #5b3fd6;
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* Subtle editorial color grading on WebGL scene */
+.canvas-container-2cN-QhJ canvas {
+  filter: saturate(1.18) contrast(1.06);
+}
+
+/* Non-blocking ambient studio aurora & soft vignette around viewport edges */
+.canvas-container-2cN-QhJ::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(
+      ellipse 55% 45% at 8% 10%,
+      rgba(91, 63, 214, 0.16) 0%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse 50% 45% at 92% 88%,
+      rgba(240, 113, 103, 0.16) 0%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse 70% 70% at 50% 50%,
+      transparent 58%,
+      rgba(18, 21, 43, 0.14) 100%
+    );
+}
+
+/* 2. Signature Luxury Frosted-Glass Header Capsule & Top-Right Action Ring
+   -------------------------------------------------------------------------- */
+.header-24w94Wy .container--lDpi28 {
+  align-items: center;
+}
+
+.header-24w94Wy .logo-3DxDOnd {
+  width: clamp(168px, 44vw, 206px);
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(22px) saturate(175%);
+  backdrop-filter: blur(22px) saturate(175%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  color: var(--solis-ink);
+  box-shadow: 0 12px 32px rgba(17, 19, 34, 0.12),
+    0 2px 8px rgba(91, 63, 214, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  overflow: visible;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+@media (min-width: 800px) {
+  .header-24w94Wy .logo-3DxDOnd {
+    width: clamp(214px, 16em, 276px);
+    padding: 11px 24px;
+  }
+}
+
+.header-24w94Wy .logo-3DxDOnd a,
+.header-24w94Wy .logo-1Zoqcx6 {
+  display: block;
+  color: var(--solis-ink) !important;
+  overflow: visible;
+}
+
+.logo-1Zoqcx6 svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+@media (hover: hover) {
+  .header-24w94Wy .logo-3DxDOnd:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 40px rgba(17, 19, 34, 0.16),
+      0 4px 12px rgba(91, 63, 214, 0.14),
+      inset 0 1px 0 #ffffff;
+  }
+}
+
+/* Top-right '?' menu button with luminous obsidian-glass ring */
+.menu-button-7beQdAD .button-36VQtyq {
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(17, 19, 34, 0.18),
+    0 0 0 1.5px rgba(255, 255, 255, 0.78);
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease;
+}
+
+@media (hover: hover) {
+  .menu-button-7beQdAD .button-36VQtyq:hover {
+    transform: scale(1.07);
+    box-shadow: 0 14px 36px rgba(91, 63, 214, 0.3),
+      0 0 0 2px rgba(255, 255, 255, 0.95);
+  }
+}
+
+.orientation-landscape-warning-3GEbxSt .company-logo-wrapper-2OJbyi- {
+  width: clamp(160px, 38vw, 220px);
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  color: var(--solis-ink);
+}
+
+/* 3. Dramatic Editorial Typography & Gradient Script Emphasis
+   -------------------------------------------------------------------------- */
+.heading-01,
+.heading-02 {
+  color: var(--solis-ink);
+  letter-spacing: -0.02em;
+}
+
+.copy-01 {
+  color: var(--solis-ink-soft);
+}
+
+.heading-01 span,
+.heading-02 span,
+.outro-page-1OivOp6 .heading--Dro210 span,
+.end-layout-one-2iILtuy .heading-2ZINE7T span span,
+.end-layout-two-owjXYVF .heading-2pow6uU span span,
+.end-layout-three-2zZQpt8 .heading-2CaPBTr span span,
+.end-heading-3yG_go3 .container-nUqSNja .copy-q325Ife span,
+.about-first-section-12yWvq2 .title-copy-1wYraFE span,
+.about-second-section-1qKrnXm .title-copy-3rfy_o6 span {
+  display: inline-block;
+  background: var(--solis-accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.05;
+  vertical-align: baseline;
+  padding: 0.36em 0.14em 0.22em;
+  margin: -0.36em -0.06em -0.22em;
+}
+
+.home-page-7_P_AJC .welcome-3__MkzE,
+.home-page-7_P_AJC .experiment-2Uu3hqE {
+  text-shadow: 0 6px 28px rgba(18, 21, 43, 0.24);
+}
+
+/* 4. /intro Frosted-Glass Editorial Stage Card
+   -------------------------------------------------------------------------- */
+.introduction-page-1vsnkac .top-15ByJFK {
+  flex: 0 1 auto;
+  margin: auto;
+  width: min(92%, 60em);
+  background: var(--solis-glass-bg);
+  -webkit-backdrop-filter: blur(26px) saturate(185%);
+  backdrop-filter: blur(26px) saturate(185%);
+  border: 1px solid var(--solis-glass-border);
+  border-radius: 32px;
+  padding: 2.6em 3.2em;
+  box-shadow: var(--solis-glass-shadow);
+}
+
+.introduction-page-1vsnkac .copy-1cLOD39 {
+  padding-top: 2em;
+}
+
+@media (min-width: 800px) {
+  .introduction-page-1vsnkac .top-15ByJFK {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 3em 3.8em;
+  }
+}
+
+/* 5. Floating Vertical Glassmorphic Pagination Dock (only when bullets visible)
+   -------------------------------------------------------------------------- */
+.pagination-12jQ3ue .bullets-JcgBqXy {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 12px 8px;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  transition: background-color 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.pagination-12jQ3ue .bullets-JcgBqXy:empty {
+  display: none;
+}
+
+.pagination-12jQ3ue .bullets-JcgBqXy:has(.bullet-1x8PUOr[style*="visibility: inherit"]),
+.pagination-12jQ3ue .bullets-JcgBqXy:has(.bullet-1x8PUOr[style*="opacity: 1"]) {
+  background: rgba(255, 255, 255, 0.66);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  backdrop-filter: blur(18px) saturate(165%);
+  border-color: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 14px 36px rgba(17, 19, 34, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94);
+}
+
+@media (min-width: 800px) {
+  .pagination-12jQ3ue .label-2VwbRQ7 {
+    left: calc(100% + 14px);
+  }
+
+  .pagination-12jQ3ue .label-2VwbRQ7 .copy-3Quqx-8 {
+    background: rgba(18, 21, 43, 0.86);
+    color: #ffffff;
+    padding: 5px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 22px rgba(17, 19, 34, 0.2);
+    letter-spacing: 0.08em;
+  }
+}
+
+/* 6. /closest-colleague-name Frosted-Glass Studio Card & Gradient Focus Input
+   -------------------------------------------------------------------------- */
+.name-page-2QQHfuO .top-t8eqkIR {
+  flex: 0 1 auto;
+  margin: auto;
+  width: min(92%, 44em);
+  background: var(--solis-glass-bg);
+  -webkit-backdrop-filter: blur(26px) saturate(185%);
+  backdrop-filter: blur(26px) saturate(185%);
+  border: 1px solid var(--solis-glass-border);
+  border-radius: 32px;
+  padding: 2.6em 3em 2em;
+  box-shadow: var(--solis-glass-shadow);
+}
+
+.name-input-3XQuMX- input {
+  color: var(--solis-ink);
+  caret-color: #5b3fd6;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.name-input-3XQuMX- input:focus-visible {
+  outline: none;
+}
+
+.name-input-3XQuMX- input::placeholder {
+  color: rgba(18, 21, 43, 0.42);
+  transition: opacity 0.22s ease;
+}
+
+.name-input-3XQuMX- input:focus::placeholder {
+  opacity: 0.24;
+}
+
+.name-input-3XQuMX-:after {
+  height: 2px;
+  background: rgba(18, 21, 43, 0.28);
+  border-radius: 2px;
+  transition: background 0.3s ease, height 0.28s ease, box-shadow 0.28s ease;
+}
+
+.name-input-3XQuMX-:focus-within:after {
+  height: 3px;
+  background: var(--solis-accent-gradient);
+  box-shadow: 0 4px 16px rgba(91, 63, 214, 0.32);
+}
+
+.name-page-2QQHfuO .name-error-390eKsf {
+  color: #c92a2a;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* "SKIP THIS STEP" obsidian-glass pill with comfortable bottom breathing room */
+.name-page-2QQHfuO .bottom-125D3ng {
+  flex: 0 0 auto;
+  padding-bottom: 2em;
+}
+
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l {
+  border-radius: 999px;
+}
+
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l .button-2WkjNs5,
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l .link-WhjFw04 {
+  border-radius: 999px;
+  padding: 0.8em 2em;
+}
+
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l .background-3B2D7cA {
+  background-color: rgba(18, 21, 43, 0.86);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  box-shadow: 0 12px 32px rgba(17, 19, 34, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l .label-qik1D45 {
+  mix-blend-mode: normal;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+}
+
+.name-page-2QQHfuO .bottom-125D3ng .text-button-3Qhsg4l .hover-background-2kmIM8A {
+  background-color: #5b3fd6;
+}
+
+/* 7. Luxury Obsidian Floating Pills, Context Cards, Popups & Controls
+   -------------------------------------------------------------------------- */
+.home-page-7_P_AJC .indicator-1Hf0AOj,
+.interaction-options-36U4txO .indicator-2p-J5zw,
+.end-layout-one-2iILtuy .scroll-indicator-NiaGrcr,
+.end-layout-two-owjXYVF .scroll-indicator-2j7pmjv,
+.end-layout-three-2zZQpt8 .scroll-indicator-13nzQw5,
+.end-videos-1gDwfpf .bottom-1nYicDD {
+  background-color: rgba(18, 21, 43, 0.86);
+  color: #ffffff;
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 0;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  letter-spacing: 0.08em;
+  box-shadow: 0 -6px 28px rgba(17, 19, 34, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.text-button-3Qhsg4l .background-3B2D7cA {
+  background-color: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  border-bottom: 0;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  box-shadow: 0 -4px 28px rgba(24, 20, 58, 0.16),
+    inset 0 1px 0 #ffffff;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .text-button-3Qhsg4l:hover .background-3B2D7cA {
+    box-shadow: 0 -6px 36px rgba(91, 63, 214, 0.24),
+      inset 0 1px 0 #ffffff;
+  }
+}
+
+.clarification-note-card-9yJrNE4 .background-39bN7P_ {
+  background: var(--solis-glass-bg);
+  -webkit-backdrop-filter: blur(22px) saturate(175%);
+  backdrop-filter: blur(22px) saturate(175%);
+  border: 1px solid var(--solis-glass-border);
+  box-shadow: var(--solis-glass-shadow);
+}
+
+.cookie-popup-2LSWces {
+  background: rgba(255, 255, 255, 0.88);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  backdrop-filter: blur(20px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  box-shadow: 0 22px 54px rgba(17, 19, 34, 0.18),
+    inset 0 1px 0 #ffffff;
+}
+
+/* Tactile Sound Control Pill */
+.sound-button-1BXi1pB .button-3r_Vt_p {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65em;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.76);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 28px rgba(17, 19, 34, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  cursor: pointer;
+  transition: background-color 0.25s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .sound-button-1BXi1pB .button-3r_Vt_p:hover {
+    background-color: rgba(255, 255, 255, 0.94);
+    transform: translateY(-2px) scale(1.06);
+    box-shadow: 0 14px 34px rgba(91, 63, 214, 0.24),
+      inset 0 1px 0 #ffffff;
+  }
+}
+
+/* Scenario Choice Buttons (Square / Triangle / Circle) */
+.blob-option-button-dofoab6 .button-15kavyB {
+  filter: drop-shadow(0 12px 24px rgba(18, 21, 43, 0.2));
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.28s ease;
+}
+
+@media (hover: hover) {
+  .blob-option-button-dofoab6 .button-15kavyB:hover {
+    transform: translateY(-4px) scale(1.06);
+    filter: drop-shadow(0 18px 34px rgba(91, 63, 214, 0.34));
+  }
+}
+
+.blob-option-button-dofoab6 .selected-background-UOJTluk {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9),
+    0 0 28px rgba(91, 63, 214, 0.38);
+}
+
+/* Vibrant Gradient Story Progress Bar */
+.story-viewer-2_HUPkV .duration-container-3FnhkjM {
+  height: 5px;
+  background: rgba(255, 255, 255, 0.36);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.story-viewer-2_HUPkV .duration-container-3FnhkjM .progress-3QEFi9l {
+  background: var(--solis-accent-gradient);
+  border-radius: 0 3px 3px 0;
+  box-shadow: 0 0 14px rgba(200, 75, 158, 0.45);
+}
+
+/* 8. Gallery-Grade Editorial Images, Organic Masked Media & Video Modal
+   -------------------------------------------------------------------------- */
+.responsive-image-1tHbyAj img,
+.poster-item-container img,
+.video-item-1bHfxz5 .poster-3L5pd25 img,
+.triangle-video-item-1SslMj7 .poster-RZDOvgP img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.video-item-1bHfxz5 .card-1F4YCpZ,
+.triangle-video-item-1SslMj7 .card-3WwBCO9 {
+  filter: drop-shadow(0 16px 32px rgba(17, 19, 34, 0.14));
+  transition: filter 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) {
+  .video-item-1bHfxz5:hover .card-1F4YCpZ,
+  .triangle-video-item-1SslMj7:hover .card-3WwBCO9 {
+    filter: drop-shadow(0 24px 44px rgba(91, 63, 214, 0.24));
+  }
+
+  .video-item-1bHfxz5:hover .poster-3L5pd25 img,
+  .triangle-video-item-1SslMj7:hover .poster-RZDOvgP img {
+    transform: scale(1.04);
+  }
+}
+
+.summary-video-open-30LCXZi {
+  z-index: 60;
+}
+
+.summary-video-open-30LCXZi .overlay-1pQmQwT {
+  z-index: 60;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.summary-video-open-30LCXZi .content-3qy-1vm {
+  z-index: 61;
+}
+
+.summary-video-open-30LCXZi .content-3qy-1vm > div {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 28px 72px rgba(17, 19, 34, 0.32);
+}
+
+.summary-video-open-30LCXZi .button-wAu2l7M {
+  z-index: 62;
+}
+
+/* 9. Caption & Attribution Contrast + Resource Slide Top Clearance
+   -------------------------------------------------------------------------- */
+.color-light-20,
+.end-layout-one-2iILtuy .author-kxby2jC span,
+.end-layout-two-owjXYVF .author-WfYOYGY span,
+.end-layout-three-2zZQpt8 .author-3aG3Bx_ span,
+.about-first-section-12yWvq2 .source-copy-2_fquP2,
+.about-second-section-1qKrnXm .source-copy-3RaNmQa {
+  color: var(--solis-muted);
+}
+
+@media (min-width: 800px) {
+  .end-layout-one-2iILtuy .heading-container-3JxuyYG {
+    margin-top: max(9em, 108px);
+  }
+
+  .end-layout-two-owjXYVF .heading-container-2ke8mMU {
+    margin-top: max(10em, 112px);
+  }
+
+  .end-layout-three-2zZQpt8 .heading-container-3arjU1C {
+    margin-top: max(8em, 104px);
+  }
+}
+
+/* 10. Mobile Responsiveness & Safe-Area Polish (< 800px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 799px) {
+  .header-24w94Wy .container--lDpi28 {
+    padding-top: max(1.6em, env(safe-area-inset-top));
+    padding-bottom: 1em;
+  }
+
+  .footer-2zH06ot .container-3tjiohW {
+    padding-bottom: max(2em, env(safe-area-inset-bottom));
+    align-items: center;
+  }
+
+  .introduction-page-1vsnkac .top-15ByJFK {
+    width: calc(100% - 16px);
+    padding: 2.1em 1.5em;
+    border-radius: 24px;
+    margin-top: 8.5em;
+    margin-bottom: 1.5em;
+  }
+
+  .name-page-2QQHfuO .top-t8eqkIR {
+    width: calc(100% - 16px);
+    padding: 2em 1.5em 1.6em;
+    border-radius: 24px;
+  }
+
+  .pagination-12jQ3ue {
+    padding-left: 10px;
+  }
+
+  .pagination-12jQ3ue .bullets-JcgBqXy {
+    padding: 8px 5px;
+  }
+
+  .home-page-7_P_AJC .indicator-1Hf0AOj,
+  .interaction-options-36U4txO .indicator-2p-J5zw,
+  .end-layout-one-2iILtuy .scroll-indicator-NiaGrcr,
+  .end-layout-two-owjXYVF .scroll-indicator-2j7pmjv,
+  .end-layout-three-2zZQpt8 .scroll-indicator-13nzQw5,
+  .end-videos-1gDwfpf .bottom-1nYicDD {
+    width: auto;
+    max-width: calc(100vw - 24px);
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
+    padding: 0.72em 1.25em max(0.75em, env(safe-area-inset-bottom));
+  }
+
+  .text-button-3Qhsg4l .button-2WkjNs5,
+  .text-button-3Qhsg4l .link-WhjFw04 {
+    max-width: calc(100vw - 32px);
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  .about-2VYiL-_ .scroll-content,
+  .about-2VYiL-_ .about-second-section-1qKrnXm {
+    padding-bottom: 6.5em;
+  }
+
+  .about-2VYiL-_ .container-AyXqYfK:last-child {
+    padding-bottom: 9.5em;
+  }
+
+  .end-layout-one-2iILtuy .lead-2ZjilSt {
+    margin-top: max(12em, 108px);
+  }
+
+  .end-layout-two-owjXYVF .heading-container-2ke8mMU {
+    margin-top: max(9em, 100px);
+  }
+
+  .end-layout-three-2zZQpt8 .lead-23whCfP {
+    margin-top: max(10em, 100px);
+  }
+
+  .clarification-note-card-9yJrNE4 .background-39bN7P_ {
+    border-radius: 30px;
+  }
+
+  .cookie-popup-2LSWces {
+    padding: 20px 24px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
+
+/* 11. Reduced Motion Accessibility
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .header-24w94Wy .logo-3DxDOnd,
+  .menu-button-7beQdAD .button-36VQtyq,
+  .sound-button-1BXi1pB .button-3r_Vt_p,
+  .blob-option-button-dofoab6 .button-15kavyB,
+  .responsive-image-1tHbyAj img,
+  .poster-item-container img,
+  .video-item-1bHfxz5 .poster-3L5pd25 img,
+  .triangle-video-item-1SslMj7 .poster-RZDOvgP img,
+  .video-item-1bHfxz5 .card-1F4YCpZ,
+  .triangle-video-item-1SslMj7 .card-3WwBCO9 {
+    transition: none;
+  }
+}
