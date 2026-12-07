@@ -6,6 +6,9 @@
 
 **Human-centered interactive storytelling meets glassmorphic art direction.** — A buildless, self-contained 3D WebGL experience crafted with custom editorial imagery, frosted-glass UI choreography, and a high-concurrency Python HTTP/1.1 + gzip local server.
 
+[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annoris.github.io%2Fsolis--studio-5b3fd6?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=12152b)](https://annoris.github.io/solis-studio/)
+<br/>
+
 [![WebGL + glTF](https://img.shields.io/badge/WebGL-19_glTF_3D_Scenes-5b3fd6?style=flat-square&logo=webgl&logoColor=ffffff)](#technical-architecture--project-structure)
 [![CSS3 Art Direction](https://img.shields.io/badge/CSS3-Glassmorphism_%26_Aurora-c84b9e?style=flat-square&logo=css3&logoColor=ffffff)](#visual-system-typography--motion)
 [![Performance](https://img.shields.io/badge/Images-91.7%25_Lighter-14b8a6?style=flat-square)](#performance--engineering-highlights)
