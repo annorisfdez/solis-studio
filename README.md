@@ -6,7 +6,7 @@
 
 **Human-centered interactive storytelling meets glassmorphic art direction.** — A buildless, self-contained 3D WebGL experience crafted with custom editorial imagery, frosted-glass UI choreography, and a high-concurrency Python HTTP/1.1 + gzip local server.
 
-[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annoris.github.io%2Fsolis--studio-5b3fd6?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=12152b)](https://annoris.github.io/solis-studio/)
+[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annorisfdez.github.io%2Fsolis--studio-5b3fd6?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=12152b)](https://annorisfdez.github.io/solis-studio/)
 <br/>
 
 [![WebGL + glTF](https://img.shields.io/badge/WebGL-19_glTF_3D_Scenes-5b3fd6?style=flat-square&logo=webgl&logoColor=ffffff)](#technical-architecture--project-structure)
@@ -195,7 +195,7 @@ Double-click [`Start.command`](Start.command) in Finder. It starts the local ser
 
 ### Option 2 — Terminal
 ```bash
-git clone https://github.com/annoris/solis-studio.git
+git clone https://github.com/annorisfdez/solis-studio.git
 cd solis-studio
 python3 server.py
 ```
