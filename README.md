@@ -1,209 +1,163 @@
 <div align="center">
+  <img src="./site/brand/logo.svg" alt="SOLIS STUDIO Logo" width="240" />
 
-<img src=".github/assets/banner.svg" alt="SOLIS STUDIO — Interactive AI Automation Studio" width="100%" />
+  <h1>SOLIS STUDIO — Interactive 3D WebGL &amp; Glassmorphic Storytelling Experience</h1>
 
-# SOLIS STUDIO · Interactive 3D WebGL Experience
+  <p>
+    <strong>A buildless, self-contained 3D WebGL experience blending 19 animated glTF scenes, 8 custom GLSL shaders, spatial audio, bespoke editorial art, and a high-concurrency Python HTTP/1.1 + gzip server.</strong>
+  </p>
 
-**Human-centered interactive storytelling meets glassmorphic art direction.** — A buildless, self-contained 3D WebGL experience crafted with custom editorial imagery, frosted-glass UI choreography, and a high-concurrency Python HTTP/1.1 + gzip local server.
+  <p>
+    <a href="https://annorisfdez.github.io/solis-studio/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Fsolis--studio-5B3FD6?style=for-the-badge&labelColor=12152B" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/solis-studio">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Fsolis--studio-14B8A6?style=for-the-badge&labelColor=12152B" alt="GitHub Repository" />
+    </a>
+  </p>
 
-[![Launch Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LAUNCH_LIVE_DEMO-annorisfdez.github.io%2Fsolis--studio-5b3fd6?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=12152b)](https://annorisfdez.github.io/solis-studio/)
-<br/>
-
-[![WebGL + glTF](https://img.shields.io/badge/WebGL-19_glTF_3D_Scenes-5b3fd6?style=flat-square&logo=webgl&logoColor=ffffff)](#technical-architecture--project-structure)
-[![CSS3 Art Direction](https://img.shields.io/badge/CSS3-Glassmorphism_%26_Aurora-c84b9e?style=flat-square&logo=css3&logoColor=ffffff)](#visual-system-typography--motion)
-[![Performance](https://img.shields.io/badge/Images-91.7%25_Lighter-14b8a6?style=flat-square)](#performance--engineering-highlights)
-[![HTTP/1.1 + Gzip](https://img.shields.io/badge/Server-Python_HTTP%2F1.1_%2B_Gzip-12152b?style=flat-square&logo=python&logoColor=ffffff)](#running-locally)
-[![Dependencies](https://img.shields.io/badge/Build_Step-Zero-f07167?style=flat-square)](#running-locally)
-
-[What is SOLIS STUDIO?](#what-is-solis-studio) · [Visual Walkthrough](#visual-page-walkthrough) · [3D Editorial Gallery](#original-3d-editorial-imagery-gallery) · [Design System](#visual-system-typography--motion) · [Performance](#performance--engineering-highlights) · [Run Locally](#running-locally)
-
-<br />
-
-<img src="docs/screenshots/solis-studio-demo.gif" alt="SOLIS STUDIO live interactive tour — 3D WebGL hero, frosted-glass intro stage, About overlay, personalization input, and interactive scenario" width="100%" />
-
+  <p>
+    <img src="https://img.shields.io/badge/WebGL-19%20glTF%20Scenes-5B3FD6?style=for-the-badge&logo=webgl&logoColor=FFFFFF" alt="WebGL 19 glTF Scenes" />
+    <img src="https://img.shields.io/badge/GLSL-8%20Custom%20Shaders-C84B9E?style=for-the-badge&logoColor=FFFFFF" alt="GLSL Shaders" />
+    <img src="https://img.shields.io/badge/Python-HTTP%2F1.1%20%2B%20Gzip-12152B?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python Server" />
+    <img src="https://img.shields.io/badge/Assets-91.7%25%20Lighter-14B8A6?style=for-the-badge&labelColor=12152B" alt="91.7% Lighter Assets" />
+    <img src="https://img.shields.io/badge/Build%20Step-Zero-F07167?style=for-the-badge&labelColor=12152B" alt="Zero Build Step" />
+  </p>
 </div>
 
 ---
-
-## Table of Contents
-
-- [What is SOLIS STUDIO?](#what-is-solis-studio)
-- [Visual Page Walkthrough](#visual-page-walkthrough)
-- [Original 3D Editorial Imagery Gallery](#original-3d-editorial-imagery-gallery)
-- [Visual System, Typography & Motion](#visual-system-typography--motion)
-- [Performance & Engineering Highlights](#performance--engineering-highlights)
-- [Technical Architecture & Project Structure](#technical-architecture--project-structure)
-- [Running Locally](#running-locally)
-
----
-
-## What is SOLIS STUDIO?
-
-**SOLIS STUDIO** is a standalone interactive 3D web experience exploring how small choices shape human conversations and modern AI-assisted customer experiences. Instead of static landing pages, visitors step directly into a viewport-locked WebGL studio with animated 3D characters, organic SVG speech choreography, layered ambient audio, and a bespoke glassmorphic visual layer ([`solis-polish.css`](site/brand/solis-polish.css)).
-
-Everything runs locally with **zero external tracking, zero cookie banners, and zero build tooling**—just double-click [`Start.command`](Start.command) on macOS or run `python3 server.py` from any terminal.
-
-### Key Highlights
-
-- **Cinematic Studio Atmosphere & Glassmorphic UI (`solis-polish.css`):** Layers vivid WebGL color grading, ambient violet-coral aurora rim lighting, a frosted-glass **SOLIS STUDIO** header capsule, airy frosted-glass stage cards, obsidian-glass bottom pills, and gradient handwritten script accents without disturbing a single WebGL frame or GSAP transition.
-- **Full 3D WebGL + Spatial Audio Runtime:** Bundles all 19 `.gltf` character and stage models, 8 custom GLSL shader pairs (`blit`, `bloom`, `blur`, `circle`, `floor`, `gradient`, `noise`, `orm`), HDRI environment lighting, and 38 interactive audio stems in `.ogg` / `.mp3` / `.wav`.
-- **Six Original 3D Glassmorphic Editorial Illustrations:** Custom studio renders created specifically for SOLIS STUDIO covering AI core orchestration, 24/7 customer support, lead qualification, automated appointment booking, multi-channel workflows, and SMB growth.
-- **Privacy-First & Zero Trackers:** Google Tag Manager, third-party analytics, external debug scripts, and blocking cookie consent popups are completely removed. Names and responses stay strictly in browser memory.
-- **High-Concurrency Local Server (`server.py`):** Custom `SolisHTTPServer` with `HTTP/1.1` keep-alive, `request_queue_size = 128`, on-the-fly gzip compression, explicit MIME types for `.gltf` / `.glsl` / `.hdr` / `.woff2`, smart `Cache-Control`, and automatic port fallback.
-
----
-
-## Visual Page Walkthrough
-
-Every screenshot below was captured directly from the live rendered experience at `1440×900` desktop and `390×844` mobile viewports.
-
-### 1. 3D WebGL Hero Stage (`/`)
-
-<img src="docs/screenshots/01-hero-stage.png" alt="SOLIS STUDIO 3D WebGL Hero stage with floating sculptural letters, frosted-glass header capsule, and obsidian sound indicator pill" width="100%" />
-
-- **On Screen:** A full-bleed WebGL studio canvas renders floating 3D sculptural typography bathed in soft violet-periwinkle aurora lighting, framed by the frosted-glass **SOLIS STUDIO · AI AUTOMATION STUDIO** top-left capsule and a crisp obsidian-glass sound cue pill anchored cleanly at the bottom.
-- **Clean First Impression:** No cookie popup or third-party banner interrupts the hero—visitors jump straight into the experience with zero friction.
-
----
-
-### 2. Frosted-Glass Intro Stage (`/intro`)
-
-<img src="docs/screenshots/02-intro-stage.png" alt="SOLIS STUDIO Intro screen featuring a centered frosted-glass editorial card, gradient script typography, and glassmorphic audio toggle" width="100%" />
-
-- **On Screen:** The opening statement sits inside a translucent frosted-glass editorial stage card (`backdrop-filter: blur(26px) saturate(185%)`, luminous hairline border, deep ambient shadow) paired with the top-right obsidian `?` trigger and the bottom-right frosted pearl sound toggle.
-- **Typography:** Wide geometric `Adieu` display headlines in deep obsidian-indigo (`#12152b`) pair with `Manrope` body copy for effortless legibility against the animated 3D horizon.
-
----
-
-### 3. About Overlay (`?`)
-
-<img src="docs/screenshots/03-about-overlay.png" alt="SOLIS STUDIO full-screen organic About overlay with gradient handwritten emphasis typography and clean editorial layout" width="100%" />
-
-- **On Screen:** Clicking the top-right `?` button reveals a sweeping organic white overlay with custom smooth scrollbars, gradient `Distinct Style Script` display accents (`#5b3fd6 → #c84b9e → #f07167`), and clean **SOLIS STUDIO** project narrative.
-
----
-
-### 4. Personalization Input (`/closest-colleague-name`)
-
-<img src="docs/screenshots/04-personalization-input.png" alt="SOLIS STUDIO colleague name personalization stage inside a frosted-glass card with gradient script accent and obsidian Skip button" width="100%" />
-
-- **On Screen:** A centered frosted-glass input card invites the visitor to personalize the scenarios with a colleague or friend's name, featuring an animated gradient focus underline, crisp `aria-label` accessibility, and an elevated obsidian-glass **SKIP THIS STEP** pill floating cleanly above the bottom viewport edge.
-
----
-
-### 5. Interactive 3D Scenario Stage (`/the-joke`)
-
-<img src="docs/screenshots/05-scenario-stage.png" alt="SOLIS STUDIO interactive 3D scenario stage with animated characters, organic speech choreography, and floating glass pagination dock" width="100%" />
-
-- **On Screen:** Three interactive workplace scenarios unfold in full 3D with dynamic camera framing, reactive character expressions (including the restored `astro_comforted.png` texture), shape-coded response buttons, and a vertical frosted-glass pagination dock that only appears once scenarios begin.
-
----
-
-### 6. Responsive Mobile Experience (`390×844`)
 
 <div align="center">
-<img src="docs/screenshots/06-mobile-intro.png" alt="SOLIS STUDIO mobile responsive view at 390x844 showing crisp header logo capsule, frosted stage card, and safe-area controls" width="360" />
+  <a href="https://annorisfdez.github.io/solis-studio/">
+    <img src="./docs/screenshots/solis-studio-demo.gif" alt="SOLIS STUDIO live interactive 3D WebGL walkthrough" width="100%" />
+  </a>
+  <br />
+  <sub><em>Live 3D WebGL tour — <a href="https://annorisfdez.github.io/solis-studio/">launch the interactive studio</a>.</em></sub>
 </div>
 
-- **On Screen:** At `390×844`, the **SOLIS STUDIO** header capsule scales cleanly without clipping, bottom pills wrap naturally within viewport margins, and safe-area insets keep every control comfortably reachable on touch devices.
+---
+
+## What It Does
+
+**SOLIS STUDIO** is a standalone interactive 3D web experience exploring how small choices shape human conversations and modern AI-assisted customer experiences. Instead of scrolling a static landing page, visitors enter a viewport-locked WebGL studio featuring animated 3D characters, frosted-glass editorial cards, organic SVG speech choreography, spatial audio stems, and custom 3D glassmorphic illustrations — served with zero trackers and zero build steps.
 
 ---
 
-## Original 3D Editorial Imagery Gallery
+## What Problem It Solves
 
-Six custom matte-ceramic and frosted-glass 3D illustrations live in [`site/image/summary/`](site/image/summary/), color-matched to the studio's lavender, periwinkle, deep indigo, warm coral, and butter-gold palette—and compressed by **91.7%** for near-instant loading:
-
-| AI Automation Core | 24/7 Customer Support | Lead Qualification & Sales |
-| :---: | :---: | :---: |
-| <img src="site/image/summary/header-image.png" alt="AI Automation Core" width="260" /> | <img src="site/image/summary/the_joke.png" alt="24/7 Customer Support Automation" width="260" /> | <img src="site/image/summary/the_client.png" alt="Lead Qualification and Sales Closing" width="260" /> |
-| `header-image.png` *(108 KB)* | `the_joke.png` *(114 KB)* | `the_client.png` *(89 KB)* |
-
-| Automated Appointment Booking | Multi-Channel AI Workflows | Scalable SMB Growth |
-| :---: | :---: | :---: |
-| <img src="site/image/summary/the_outing.png" alt="Automated Appointment Booking" width="260" /> | <img src="site/image/summary/low-end-video-01.png" alt="Multi-Channel AI Workflow Automation" width="260" /> | <img src="site/image/summary/low-end-video-02.png" alt="Scalable SMB Growth" width="260" /> |
-| `the_outing.png` *(128 KB)* | `low-end-video-01.png` *(92 KB)* | `low-end-video-02.png` *(91 KB)* |
+Heavy 3D web showcases frequently stall on cold loads, drown users in cookie banners and tracking scripts, or require brittle bundler setups just to run locally. **SOLIS STUDIO** solves this by compressing editorial assets by **91.7%**, removing all third-party trackers, and shipping a hardened multi-threaded Python `HTTP/1.1` + gzip server that delivers 60 concurrent assets with zero socket resets.
 
 ---
 
-## Visual System, Typography & Motion
+## Who It's For
 
-| Token / Element | Specification | Role |
-| :--- | :--- | :--- |
-| **Primary Ink** | `#12152b` (Obsidian Indigo) | Display headings, logo wordmark, high-contrast UI |
-| **Script Accent Gradient** | `#5b3fd6 → #c84b9e → #f07167` | Inline `Distinct Style Script` editorial emphasis words |
-| **Studio Atmosphere** | `#c9b2c5 → #afb6e5` + Aurora Glow | Ambient WebGL canvas + non-blocking studio rim light |
-| **Glassmorphic Cards** | `rgba(255, 255, 255, 0.58–0.78)` + `blur(22–26px)` | Header capsule, `/intro` & name stage cards, pagination dock |
-| **Obsidian Controls** | `rgba(18, 21, 43, 0.86)` + `#ffffff` | Floating bottom pills, Skip CTA, active chapter badges |
-| **Display & Body Fonts** | `Adieu`, `Distinct Style Script`, `Manrope` | Fluid viewport-scaled typography (`480px → 1920px`) |
+- **Creative directors and digital studios** seeking an expressive 3D WebGL storytelling experience with refined glassmorphic art direction.
+- **Small and medium businesses** showcasing customer support, lead qualification, and appointment booking concepts through memorable interactive media.
+- **Frontend and WebGL developers** studying glTF scene choreography, custom GLSL shading, asset compression, and high-concurrency local static serving.
 
 ---
 
-## Performance & Engineering Highlights
+## Key Features
 
-Before publishing, the entire asset pipeline and local server were audited and hardened across real concurrent cold-load bursts:
-
-| Optimization | Before | After | Impact |
-| :--- | ---: | ---: | :---: |
-| **6 Editorial Summary PNGs** | 7.14 MB | **608 KB** | **-91.7% (6.55 MB saved)** |
-| **`vendors.js` (HTTP Gzip)** | 1.65 MB | **461 KB** | **-72.1%** |
-| **`king.gltf` (HTTP Gzip)** | 400 KB | **17 KB** | **-95.7%** |
-| **Favicon Payload (`/favicon.ico` + 64px PNG)** | 530 KB + 404 | **1.7 KB + 4.3 KB (200 OK)** | **0 404s** |
-| **Concurrent Cold-Load Burst (60 assets)** | Socket resets (`backlog=5`) | **60/60 HTTP 200 (`backlog=128`)** | **Zero stalls** |
+- **19 Animated glTF Scenes & 8 Custom GLSL Shaders:** Full 3D character, prop, and title rigs paired with `blit`, `bloom`, `blur`, `circle`, `floor`, `gradient`, `noise`, and `orm` shaders plus HDRI reflections.
+- **Glassmorphic Art Direction (`solis-polish.css`):** Ambient violet-coral aurora lighting, frosted-glass stage cards (`backdrop-filter: blur(26px)`), obsidian-glass action pills, and gradient `Distinct Style Script` emphasis accents.
+- **Spatial Audio Runtime:** 38 bundled `.ogg`, `.mp3`, and `.wav` interactive audio stems controlled by a floating sound toggle.
+- **Six Custom 3D Editorial Illustrations:** Matte-ceramic and frosted-glass studio renders compressed from **7.14 MB down to 608 KB** (**-91.7%**).
+- **Hardened Python HTTP/1.1 + Gzip Server (`server.py`):** Features `request_queue_size = 128`, on-the-fly gzip compression (`vendors.js` `-72.1%`, `king.gltf` `-95.7%`), explicit MIME types for `.gltf`/`.glsl`/`.hdr`/`.woff2`, and automatic port fallback (`4190–4200`).
+- **Privacy-First & Zero Build Step:** Zero Google Tag Manager, zero analytics, zero cookie popups, and zero `npm install` requirements.
 
 ---
 
-## Technical Architecture & Project Structure
+## Tech Stack
 
-```text
-solis-studio/
-├── .github/assets/
-│   └── banner.svg              # Custom GitHub showcase banner
-├── docs/screenshots/
-│   ├── solis-studio-demo.gif   # Animated UI walkthrough GIF
-│   ├── 01-hero-stage.png       # Desktop 1440×900 WebGL Hero
-│   ├── 02-intro-stage.png      # Desktop frosted-glass Intro stage
-│   ├── 03-about-overlay.png    # Organic About overlay
-│   ├── 04-personalization-input.png
-│   ├── 05-scenario-stage.png   # 3D interactive scenario + dock
-│   └── 06-mobile-intro.png     # Mobile 390×844 responsive view
-├── site/
-│   ├── index.html              # WCAG-compliant entry + metadata
-│   ├── favicon.ico             # 32×32 ICO favicon
-│   ├── brand/
-│   │   ├── solis-polish.css    # Glassmorphic & aurora visual polish layer
-│   │   ├── logo.svg            # Crisp geometric SOLIS STUDIO lockup
-│   │   ├── favicon.svg         # Vector emblem favicon
-│   │   └── favicon-64.png      # 64×64 touch icon
-│   ├── image/                  # 6 custom 3D illustrations, face textures, pagination
-│   ├── models/                 # 19 glTF 3D character, prop, and title rigs
-│   ├── shaders/                # 8 GLSL vertex/fragment shader pairs
-│   ├── hdri/ & pisaRGBM16/     # Studio specular HDRI & cubemap reflections
-│   └── version/1646761673841/  # Vue 2 + Three.js runtime, fonts, Lottie & audio
-├── server.py                   # Hardened Python HTTP/1.1 + Gzip local server
-├── Start.command               # One-click macOS launcher
-└── PROJECT.txt                 # Concise project metadata
-```
+| Layer | Technology |
+| :--- | :--- |
+| **3D Graphics & Shaders** | WebGL, Three.js, 19 `.gltf` Rigs, 8 Custom GLSL Shader Pairs, HDRI Cubemap |
+| **UI & Art Direction** | Vue 2 Runtime, `solis-polish.css` Glassmorphism, SVG Choreography, Lottie |
+| **Typography** | `Adieu`, `Distinct Style Script`, `Manrope` (fluid viewport scaling) |
+| **Audio** | 38 Spatial Audio Stems (`.ogg`, `.mp3`, `.wav`) |
+| **Local Server** | Custom Python 3 `SolisHTTPServer` (`HTTP/1.1` keep-alive + gzip) |
+| **Hosting** | GitHub Pages (automated zero-backend static deployment) |
 
 ---
 
-## Running Locally
+## Live Demo
 
-No `npm install`, Docker, or build step is required—only **Python 3**.
+Explore the live interactive 3D studio here: **[https://annorisfdez.github.io/solis-studio/](https://annorisfdez.github.io/solis-studio/)**
 
-### Option 1 — macOS One-Click Launcher
-Double-click [`Start.command`](Start.command) in Finder. It starts the local server and opens your browser automatically.
+**What to try:**
+1. Click into the **3D WebGL hero stage** and listen with the frosted pearl audio toggle to experience layered spatial sound.
+2. Open the top-right **`?` About overlay** to inspect the organic curved reveal and gradient script typography.
+3. Enter a colleague's name (or skip) to step into the **interactive 3D workplace scenarios** with reactive character expressions and chapter pagination.
 
-### Option 2 — Terminal
+---
+
+## How to Install & Run Locally
+
+No `npm install`, Docker, or build tooling is needed — only **Python 3**.
+
+### Option 1 — Terminal (recommended)
+
 ```bash
 git clone https://github.com/annorisfdez/solis-studio.git
 cd solis-studio
 python3 server.py
 ```
 
-Then open **http://127.0.0.1:4190/** in your browser. If port `4190` is already in use, `server.py` automatically falls back to the next available port (`4191–4200`), or you can specify one manually:
+Open `http://127.0.0.1:4190/` in your browser (override the port with `PORT=4205 python3 server.py` if needed).
 
-```bash
-PORT=4205 python3 server.py
-```
+### Option 2 — macOS One-Click Launcher
 
-> **Note:** Always open the experience via `server.py` rather than opening `site/index.html` directly over `file://`, as WebGL shaders, glTF binaries, and spatial audio require HTTP serving.
+Double-click `Start.command` in Finder to launch the server and open your browser automatically.
+
+> Always serve the project via `server.py` rather than opening `site/index.html` over `file://`, as WebGL shaders, `.gltf` binaries, and spatial audio require HTTP serving.
+
+---
+
+## Key Screenshots
+
+### Live Interactive Stages
+
+| 3D WebGL Hero Stage (`1440×900`) | Frosted-Glass Intro Stage |
+| :---: | :---: |
+| <img src="./docs/screenshots/01-hero-stage.png" alt="SOLIS STUDIO 3D WebGL Hero Stage" width="420" /> | <img src="./docs/screenshots/02-intro-stage.png" alt="SOLIS STUDIO Frosted-Glass Intro Stage" width="420" /> |
+
+| Organic About Overlay (`?`) | Personalization Input Stage |
+| :---: | :---: |
+| <img src="./docs/screenshots/03-about-overlay.png" alt="SOLIS STUDIO About Overlay" width="420" /> | <img src="./docs/screenshots/04-personalization-input.png" alt="SOLIS STUDIO Personalization Input" width="420" /> |
+
+| Interactive 3D Scenario Stage | Mobile Responsive View (`390×844`) |
+| :---: | :---: |
+| <img src="./docs/screenshots/05-scenario-stage.png" alt="SOLIS STUDIO Interactive 3D Scenario Stage" width="420" /> | <img src="./docs/screenshots/06-mobile-intro.png" alt="SOLIS STUDIO Mobile Responsive Intro" width="220" /> |
+
+### Original 3D Editorial Illustrations
+
+| AI Automation Core (`header-image.png`) | 24/7 Customer Support (`the_joke.png`) | Lead Qualification (`the_client.png`) |
+| :---: | :---: | :---: |
+| <img src="./site/image/summary/header-image.png" alt="AI Automation Core" width="240" /> | <img src="./site/image/summary/the_joke.png" alt="24/7 Customer Support Automation" width="240" /> | <img src="./site/image/summary/the_client.png" alt="Lead Qualification and Sales" width="240" /> |
+
+| Appointment Booking (`the_outing.png`) | Multi-Channel Workflows (`low-end-video-01.png`) | Scalable SMB Growth (`low-end-video-02.png`) |
+| :---: | :---: | :---: |
+| <img src="./site/image/summary/the_outing.png" alt="Automated Appointment Booking" width="240" /> | <img src="./site/image/summary/low-end-video-01.png" alt="Multi-Channel AI Workflows" width="240" /> | <img src="./site/image/summary/low-end-video-02.png" alt="Scalable SMB Growth" width="240" /> |
+
+---
+
+## What I Learned Building It
+
+- **Hardening cold-load concurrency:** Raising the server listen backlog from `5` to `128` and adding gzip compression turned a flaky 60-asset burst into a reliable `60/60 HTTP 200` cold load.
+- **Aggressive yet clean asset optimization:** Compressing custom editorial PNGs by **91.7%** (saving `6.55 MB`), gzipping `king.gltf` by **95.7%**, and eliminating broken favicon 404s drastically improved first paint.
+- **Non-destructive visual polish:** Layering glassmorphism, aurora rim light, and fluid typography via `solis-polish.css` elevated the art direction without modifying compiled WebGL render loops.
+- **Privacy-first interactive state:** Keeping user names and scenario choices strictly in browser memory removes cookies, consent friction, and server complexity.
+
+---
+
+## Project Status & Future Improvements
+
+**Current status:** Live, optimized, and deployed on GitHub Pages with verified desktop (`1440×900`) and mobile (`390×844`) responsiveness, zero trackers, and zero build dependencies.
+
+**Planned improvements:**
+- Optional low-power graphics preset honoring `prefers-reduced-motion` and battery constraints.
+- Expanded keyboard navigation shortcuts across scenarios and chapter pagination.
+- Automated Playwright cold-load smoke test added to continuous integration.
+- Additional localized subtitle tracks for interactive audio scenes.
